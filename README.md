@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **LEStrADE has moved to [WISPR-lab/lestrade](https://github.com/WISPR-lab/lestrade).**
+> Use the app at https://wispr-lab.github.io/lestrade/. This repository is no longer updated.
+
 # LEStrADE 
 **L**ocal **E**ngine for **Str**uctured **A**nalysis of **D**ata **E**xports (named after the minor Sherlock Holmes character, [Inspector Lestrade](https://en.wikipedia.org/wiki/Inspector_Lestrade)) is an open-source visualization tool that helps users understand their account security history using data exports from online platforms.
 
